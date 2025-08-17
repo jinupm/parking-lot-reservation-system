@@ -1,0 +1,365 @@
+Folder PATH listing for volume Windows
+Volume serial number is 506E-F1C1
+C:.
+|   .gitattributes
+|   .gitignore
+|   HELP.md
+|   mvnw
+|   mvnw.cmd
+|   pom.xml
+|   structure.txt
+|   
++---.idea
+|       .gitignore
+|       compiler.xml
+|       encodings.xml
+|       jarRepositories.xml
+|       misc.xml
+|       workspace.xml
+|       
++---.mvn
+|   \---wrapper
+|           maven-wrapper.properties
+|           
++---src
+|   +---main
+|   |   +---java
+|   |   |   \---com
+|   |   |       \---example
+|   |   |           \---parking_lot_reservation_system
+|   |   |               |   ParkingLotReservationSystemApplication.java
+|   |   |               |   
+|   |   |               +---config
+|   |   |               |       SwaggerConfig.java
+|   |   |               |       
+|   |   |               +---controller
+|   |   |               |       AvailabilityController.java
+|   |   |               |       FloorController.java
+|   |   |               |       ReservationController.java
+|   |   |               |       SlotController.java
+|   |   |               |       VehicleTypeController.java
+|   |   |               |       
+|   |   |               +---dto
+|   |   |               |   +---request
+|   |   |               |   |       FloorRequestDto.java
+|   |   |               |   |       ReservationRequestDto.java
+|   |   |               |   |       SlotRequestDto.java
+|   |   |               |   |       
+|   |   |               |   \---response
+|   |   |               |           AvailabilityResponseDto.java
+|   |   |               |           FloorResponseDto.java
+|   |   |               |           ReservationResponseDto.java
+|   |   |               |           SlotResponseDto.java
+|   |   |               |           
+|   |   |               +---entity
+|   |   |               |       Floor.java
+|   |   |               |       Reservation.java
+|   |   |               |       Slot.java
+|   |   |               |       VehicleType.java
+|   |   |               |       
+|   |   |               +---exception
+|   |   |               |       BadRequestException.java
+|   |   |               |       ConflictException.java
+|   |   |               |       GlobalExceptionHandler.java
+|   |   |               |       NotFoundException.java
+|   |   |               |       
+|   |   |               +---mapper
+|   |   |               |       FloorMapper.java
+|   |   |               |       SlotMapper.java
+|   |   |               |       
+|   |   |               +---repository
+|   |   |               |       FloorRepository.java
+|   |   |               |       ReservationRepository.java
+|   |   |               |       SlotRepository.java
+|   |   |               |       VehicleTypeRepository.java
+|   |   |               |       
+|   |   |               \---service
+|   |   |                       AvailabilityService.java
+|   |   |                       FloorService.java
+|   |   |                       ReservationService.java
+|   |   |                       SlotService.java
+|   |   |                       VehicleTypeService.java
+|   |   |                       
+|   |   \---resources
+|   |       |   application-h2.yml
+|   |       |   application-mysql.yml
+|   |       |   application.yml
+|   |       |   
+|   |       +---db
+|   |       |   \---migration
+|   |       |           V1__create_tables.sql
+|   |       |           V2__insert_sample_data.sql
+|   |       |           
+|   |       +---static
+|   |       \---templates
+|   \---test
+|       \---java
+|           \---com
+|               \---example
+|                   \---parking_lot_reservation_system
+|                       |   ParkingLotReservationSystemApplicationTests.java
+|                       |   
+|                       +---controller
+|                       |       AvailabilityControllerTest.java
+|                       |       FloorControllerTest.java
+|                       |       ReservationControllerTest.java
+|                       |       SlotControllerTest.java
+|                       |       VehicleTypeControllerTest.java
+|                       |       
+|                       +---exception
+|                       |       GlobalExceptionHandlerTest.java
+|                       |       
+|                       +---mapper
+|                       |       MapperTest.java
+|                       |       
+|                       +---repository
+|                       |       ReservationRepositoryTest.java
+|                       |       SlotRepositoryTest.java
+|                       |       
+|                       \---service
+|                               AvailabilityServiceTest.java
+|                               ReservationServiceTest.java
+|                               SlotServiceTest.java
+|                               VehicleTypeServiceTest.java
+|                               
+\---target
+    |   jacoco.exec
+    |   
+    +---classes
+    |   |   application-h2.yml
+    |   |   application-mysql.yml
+    |   |   application.yml
+    |   |   
+    |   +---com
+    |   |   \---example
+    |   |       \---parking_lot_reservation_system
+    |   |           |   ParkingLotReservationSystemApplication.class
+    |   |           |   
+    |   |           +---config
+    |   |           |       SwaggerConfig.class
+    |   |           |       
+    |   |           +---controller
+    |   |           |       AvailabilityController.class
+    |   |           |       FloorController.class
+    |   |           |       ReservationController.class
+    |   |           |       SlotController.class
+    |   |           |       VehicleTypeController.class
+    |   |           |       
+    |   |           +---dto
+    |   |           |   +---request
+    |   |           |   |       FloorRequestDto.class
+    |   |           |   |       ReservationRequestDto.class
+    |   |           |   |       SlotRequestDto.class
+    |   |           |   |       
+    |   |           |   \---response
+    |   |           |           AvailabilityResponseDto$AvailabilityResponseDtoBuilder.class
+    |   |           |           AvailabilityResponseDto.class
+    |   |           |           FloorResponseDto$FloorResponseDtoBuilder.class
+    |   |           |           FloorResponseDto.class
+    |   |           |           ReservationResponseDto$ReservationResponseDtoBuilder.class
+    |   |           |           ReservationResponseDto.class
+    |   |           |           SlotResponseDto$SlotResponseDtoBuilder.class
+    |   |           |           SlotResponseDto.class
+    |   |           |           
+    |   |           +---entity
+    |   |           |       Floor$FloorBuilder.class
+    |   |           |       Floor.class
+    |   |           |       Reservation$ReservationBuilder.class
+    |   |           |       Reservation.class
+    |   |           |       Slot$SlotBuilder.class
+    |   |           |       Slot.class
+    |   |           |       VehicleType$VehicleTypeBuilder.class
+    |   |           |       VehicleType.class
+    |   |           |       
+    |   |           +---exception
+    |   |           |       BadRequestException.class
+    |   |           |       ConflictException.class
+    |   |           |       GlobalExceptionHandler.class
+    |   |           |       NotFoundException.class
+    |   |           |       
+    |   |           +---mapper
+    |   |           |       FloorMapper.class
+    |   |           |       SlotMapper.class
+    |   |           |       
+    |   |           +---repository
+    |   |           |       FloorRepository.class
+    |   |           |       ReservationRepository.class
+    |   |           |       SlotRepository.class
+    |   |           |       VehicleTypeRepository.class
+    |   |           |       
+    |   |           \---service
+    |   |                   AvailabilityService.class
+    |   |                   FloorService.class
+    |   |                   ReservationService.class
+    |   |                   SlotService.class
+    |   |                   VehicleTypeService.class
+    |   |                   
+    |   \---db
+    |       \---migration
+    |               V1__create_tables.sql
+    |               V2__insert_sample_data.sql
+    |               
+    +---generated-sources
+    |   \---annotations
+    +---generated-test-sources
+    |   \---test-annotations
+    +---maven-status
+    |   \---maven-compiler-plugin
+    |       +---compile
+    |       |   \---default-compile
+    |       |           createdFiles.lst
+    |       |           inputFiles.lst
+    |       |           
+    |       \---testCompile
+    |           \---default-testCompile
+    |                   createdFiles.lst
+    |                   inputFiles.lst
+    |                   
+    +---site
+    |   \---jacoco
+    |       |   index.html
+    |       |   jacoco-sessions.html
+    |       |   jacoco.csv
+    |       |   jacoco.xml
+    |       |   
+    |       +---com.example.parking_lot_reservation_system
+    |       |       index.html
+    |       |       index.source.html
+    |       |       ParkingLotReservationSystemApplication.html
+    |       |       ParkingLotReservationSystemApplication.java.html
+    |       |       
+    |       +---com.example.parking_lot_reservation_system.config
+    |       |       index.html
+    |       |       index.source.html
+    |       |       SwaggerConfig.html
+    |       |       SwaggerConfig.java.html
+    |       |       
+    |       +---com.example.parking_lot_reservation_system.controller
+    |       |       AvailabilityController.html
+    |       |       AvailabilityController.java.html
+    |       |       FloorController.html
+    |       |       FloorController.java.html
+    |       |       index.html
+    |       |       index.source.html
+    |       |       ReservationController.html
+    |       |       ReservationController.java.html
+    |       |       SlotController.html
+    |       |       SlotController.java.html
+    |       |       VehicleTypeController.html
+    |       |       VehicleTypeController.java.html
+    |       |       
+    |       +---com.example.parking_lot_reservation_system.exception
+    |       |       BadRequestException.html
+    |       |       BadRequestException.java.html
+    |       |       ConflictException.html
+    |       |       ConflictException.java.html
+    |       |       GlobalExceptionHandler.html
+    |       |       GlobalExceptionHandler.java.html
+    |       |       index.html
+    |       |       index.source.html
+    |       |       NotFoundException.html
+    |       |       NotFoundException.java.html
+    |       |       
+    |       +---com.example.parking_lot_reservation_system.mapper
+    |       |       FloorMapper.html
+    |       |       FloorMapper.java.html
+    |       |       index.html
+    |       |       index.source.html
+    |       |       SlotMapper.html
+    |       |       SlotMapper.java.html
+    |       |       
+    |       +---com.example.parking_lot_reservation_system.service
+    |       |       AvailabilityService.html
+    |       |       AvailabilityService.java.html
+    |       |       FloorService.html
+    |       |       FloorService.java.html
+    |       |       index.html
+    |       |       index.source.html
+    |       |       ReservationService.html
+    |       |       ReservationService.java.html
+    |       |       SlotService.html
+    |       |       SlotService.java.html
+    |       |       VehicleTypeService.html
+    |       |       VehicleTypeService.java.html
+    |       |       
+    |       \---jacoco-resources
+    |               branchfc.gif
+    |               branchnc.gif
+    |               branchpc.gif
+    |               bundle.gif
+    |               class.gif
+    |               down.gif
+    |               greenbar.gif
+    |               group.gif
+    |               method.gif
+    |               package.gif
+    |               prettify.css
+    |               prettify.js
+    |               redbar.gif
+    |               report.css
+    |               report.gif
+    |               session.gif
+    |               sort.gif
+    |               sort.js
+    |               source.gif
+    |               up.gif
+    |               
+    +---surefire-reports
+    |       com.example.parking_lot_reservation_system.controller.AvailabilityControllerTest.txt
+    |       com.example.parking_lot_reservation_system.controller.FloorControllerTest.txt
+    |       com.example.parking_lot_reservation_system.controller.ReservationControllerTest.txt
+    |       com.example.parking_lot_reservation_system.controller.SlotControllerTest.txt
+    |       com.example.parking_lot_reservation_system.controller.VehicleTypeControllerTest.txt
+    |       com.example.parking_lot_reservation_system.exception.GlobalExceptionHandlerTest.txt
+    |       com.example.parking_lot_reservation_system.mapper.MapperTest.txt
+    |       com.example.parking_lot_reservation_system.ParkingLotReservationSystemApplicationTests.txt
+    |       com.example.parking_lot_reservation_system.repository.ReservationRepositoryTest.txt
+    |       com.example.parking_lot_reservation_system.repository.SlotRepositoryTest.txt
+    |       com.example.parking_lot_reservation_system.service.AvailabilityServiceTest.txt
+    |       com.example.parking_lot_reservation_system.service.ReservationServiceTest.txt
+    |       com.example.parking_lot_reservation_system.service.SlotServiceTest.txt
+    |       com.example.parking_lot_reservation_system.service.VehicleTypeServiceTest.txt
+    |       TEST-com.example.parking_lot_reservation_system.controller.AvailabilityControllerTest.xml
+    |       TEST-com.example.parking_lot_reservation_system.controller.FloorControllerTest.xml
+    |       TEST-com.example.parking_lot_reservation_system.controller.ReservationControllerTest.xml
+    |       TEST-com.example.parking_lot_reservation_system.controller.SlotControllerTest.xml
+    |       TEST-com.example.parking_lot_reservation_system.controller.VehicleTypeControllerTest.xml
+    |       TEST-com.example.parking_lot_reservation_system.exception.GlobalExceptionHandlerTest.xml
+    |       TEST-com.example.parking_lot_reservation_system.mapper.MapperTest.xml
+    |       TEST-com.example.parking_lot_reservation_system.ParkingLotReservationSystemApplicationTests.xml
+    |       TEST-com.example.parking_lot_reservation_system.repository.ReservationRepositoryTest.xml
+    |       TEST-com.example.parking_lot_reservation_system.repository.SlotRepositoryTest.xml
+    |       TEST-com.example.parking_lot_reservation_system.service.AvailabilityServiceTest.xml
+    |       TEST-com.example.parking_lot_reservation_system.service.ReservationServiceTest.xml
+    |       TEST-com.example.parking_lot_reservation_system.service.SlotServiceTest.xml
+    |       TEST-com.example.parking_lot_reservation_system.service.VehicleTypeServiceTest.xml
+    |       
+    \---test-classes
+        \---com
+            \---example
+                \---parking_lot_reservation_system
+                    |   ParkingLotReservationSystemApplicationTests.class
+                    |   
+                    +---controller
+                    |       AvailabilityControllerTest.class
+                    |       FloorControllerTest.class
+                    |       ReservationControllerTest.class
+                    |       SlotControllerTest.class
+                    |       VehicleTypeControllerTest.class
+                    |       
+                    +---exception
+                    |       GlobalExceptionHandlerTest.class
+                    |       
+                    +---mapper
+                    |       MapperTest.class
+                    |       
+                    +---repository
+                    |       ReservationRepositoryTest.class
+                    |       SlotRepositoryTest.class
+                    |       
+                    \---service
+                            AvailabilityServiceTest.class
+                            ReservationServiceTest.class
+                            SlotServiceTest.class
+                            VehicleTypeServiceTest.class
+                            
